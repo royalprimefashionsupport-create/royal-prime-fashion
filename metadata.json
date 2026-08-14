@@ -1,0 +1,6 @@
+{
+  "name": "Royal Prime Fashion",
+  "description": "Premium Indian streetwear and luxury fashion e-commerce store.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
